@@ -96,7 +96,7 @@ const (
 	DefaultMepPort    = "80"
 
 	// rest related constants
-	HttpsUrl            string = "https://"
+	HttpsUrl            string = "http://"
 	AccessToken         string = "access_token"
 	AuthorizationFailed string = "authorization failed"
 	MecmTenantRole      string = "ROLE_MECM_TENANT"
